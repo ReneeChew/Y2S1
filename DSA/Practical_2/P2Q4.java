@@ -6,21 +6,19 @@ package p2;
 
 /**
  *
- * @author renee
+ * @author Taruc
  */
 public class P2Q4 {
-    public static void main(String[] args) {
-        String input = "abcdef";
+    public static void main(String[] args){
+        String str = "abcdef";
         
-        // Create StringBuffer and reverse
-        StringBuffer buffer = new StringBuffer(input);
+        // Create a Stringbuffer object where it will store
+        // The orignial str value
+        StringBuffer buffer = new StringBuffer(str);
+        
         buffer.reverse();
         
-        // Convert back to String
-        String reversed = buffer.toString();
-        
-        System.out.println("String before reverse: " + input);
-        System.out.println("String after reverse: " + reversed);
+        System.out.println("String before reverse: " + str);
+        System.out.println("String after reverse: " + buffer.toString());
     }
-
 }
